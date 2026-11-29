@@ -1,1 +1,36 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Deportivo vs Barcelona (DAM)" tvg-logo="/img/cards/esp.1/401882794.jpg?v=3nf" group-title="Live Events",[LaLiga] Deportivo vs Barcelona (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-d9bd7ad827
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-d9bd7ad827
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/laliga/2026-11-29/dep-bar/playlist.m3u8?tk=Z5JlJUPCSy2RiK4foFH4Yg&e=1796016772
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] PEC Zwolle vs AZ Alkmaar (DAM)" tvg-logo="/img/cards/ned.1/401875532.jpg?v=3nf" group-title="Live Events",[Eredivisie] PEC Zwolle vs AZ Alkmaar (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-a07ff2d9b0
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-a07ff2d9b0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/eredivisie/2026-11-29/pec-az/playlist.m3u8?tk=Z5JlJUPCSy2RiK4foFH4Yg&e=1796016772
+#EXTINF:-1 tvg-chno="3" tvg-id="Racing.Dummy.us" tvg-name="[Formula 1] Qatar Grand Prix - Race (DAM)" tvg-logo="/img/f1-generic.webp" group-title="Live Events",[Formula 1] Qatar Grand Prix - Race (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-mot-f1-600057450-race
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-mot-f1-600057450-race
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/f1/2026/qatar/race/playlist.m3u8?tk=Ljz1Ed62ra7QmbjFCVLlgg&e=1796016774
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Arsenal vs Manchester City (DAM)" tvg-logo="/img/cards/eng.1/401878753.jpg?v=grn2nf" group-title="Live Events",[Premier League] Arsenal vs Manchester City (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-b7779b0218
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-b7779b0218
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-11-29/ars-mci/playlist.m3u8?tk=WUoCuQZh-vZU-Om3QYa8Cg&e=1796016775
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] TSG Hoffenheim vs FC Augsburg (DAM)" tvg-logo="/img/cards/ger.1/401884725.jpg?v=3nf" group-title="Live Events",[Bundesliga] TSG Hoffenheim vs FC Augsburg (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-a2cad770c2
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-a2cad770c2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/bundesliga/2026-11-29/tsg-fca/playlist.m3u8?tk=WUoCuQZh-vZU-Om3QYa8Cg&e=1796016775
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] AS Roma vs Monza (DAM)" tvg-logo="/img/cards/ita.1/401874769.jpg?v=light1nf" group-title="Live Events",[Serie A] AS Roma vs Monza (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-0bb767eeb1
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-0bb767eeb1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/seriea/2026-11-29/roma-mon/playlist.m3u8?tk=XaOUn420QxS3WM9jI5E6eA&e=1796016778
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Celta Vigo vs Villarreal (DAM)" tvg-logo="/img/cards/esp.1/401882795.jpg?v=3nf" group-title="Live Events",[LaLiga] Celta Vigo vs Villarreal (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-cdab4d1247
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-cdab4d1247
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/laliga/2026-11-29/cel-vil/playlist.m3u8?tk=XaOUn420QxS3WM9jI5E6eA&e=1796016778
