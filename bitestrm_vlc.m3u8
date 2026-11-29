@@ -1,71 +1,261 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="Wrexham vs. Portsmouth 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Wrexham vs. Portsmouth 1 | football (BITESTRM)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="AJ Auxerre vs. Marseille 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",AJ Auxerre vs. Marseille 1 | football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-6b7b7a90245f56043f1c.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="West Bromwich Albion vs. Bristol City 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",West Bromwich Albion vs. Bristol City 1 | football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-c1ddc7df5d82bb649cdb.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="2" tvg-id="Live.Event.us" tvg-name="Baltimore Ravens at Houston Texans 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Baltimore Ravens at Houston Texans 1 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-cc43817668b14ed96d07.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="3" tvg-id="Live.Event.us" tvg-name="Auburn Tigers at Alabama Crimson Tide 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Auburn Tigers at Alabama Crimson Tide 1 | american-football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-b7d9537fc4fec4bac3f6.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="3" tvg-id="Live.Event.us" tvg-name="Baltimore Ravens at Houston Texans 2 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Baltimore Ravens at Houston Texans 2 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-098bd850c85ed9aa3568.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="4" tvg-id="Live.Event.us" tvg-name="Tennessee Volunteers at Vanderbilt Commodores 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Tennessee Volunteers at Vanderbilt Commodores 1 | american-football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-c47038826747bd560656.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="4" tvg-id="Live.Event.us" tvg-name="Tennessee Titans at Jacksonville Jaguars 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Tennessee Titans at Jacksonville Jaguars 1 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-48beb26a2450e285e562.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="5" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="Agit Kabayel vs. Nelson Hysa 1 | fighting (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Agit Kabayel vs. Nelson Hysa 1 | fighting (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-0ba9cc8102662ffb1e78.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="5" tvg-id="Live.Event.us" tvg-name="Tennessee Titans at Jacksonville Jaguars 2 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Tennessee Titans at Jacksonville Jaguars 2 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-51c4460a73a670b75b79.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="6" tvg-id="Live.Event.us" tvg-name="West Virginia Mountaineers at Utah Utes 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",West Virginia Mountaineers at Utah Utes 1 | american-football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-e2d4971bdbbf02f56a6e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="6" tvg-id="Live.Event.us" tvg-name="Atlanta Falcons at Minnesota Vikings 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Atlanta Falcons at Minnesota Vikings 1 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-755bc0ed3cda6083026d.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="7" tvg-id="Racing.Dummy.us" tvg-name="Qatar Grand Prix - Practice 1 1 | motorsports (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Qatar Grand Prix - Practice 1 1 | motorsports (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-f1f7ad117f5497a0dfe0.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="7" tvg-id="Live.Event.us" tvg-name="Atlanta Falcons at Minnesota Vikings 2 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Atlanta Falcons at Minnesota Vikings 2 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-1bac19f1641a984878e6.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="8" tvg-id="Live.Event.us" tvg-name="Chicago Bears at Detroit Lions 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Chicago Bears at Detroit Lions 1 | american-football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-887a28091647f7d4062c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="8" tvg-id="Live.Event.us" tvg-name="Atlanta Falcons at Minnesota Vikings 3 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Atlanta Falcons at Minnesota Vikings 3 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-123b88615ef51aec496d.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="9" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="WWE NXT 1 | fighting (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",WWE NXT 1 | fighting (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-9c6d6abdf37f282622cb.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="9" tvg-id="Live.Event.us" tvg-name="New York Jets at Miami Dolphins 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",New York Jets at Miami Dolphins 1 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-dc6b492c3656834ce533.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="10" tvg-id="Football.Dummy.us" tvg-name="Arizona State Sun Devils at Arizona Wildcats 1 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Arizona State Sun Devils at Arizona Wildcats 1 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-d2a4169c383dc9b1ffd6.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="10" tvg-id="Live.Event.us" tvg-name="New York Jets at Miami Dolphins 2 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",New York Jets at Miami Dolphins 2 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-865b4379ea25ac10d642.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="11" tvg-id="Football.Dummy.us" tvg-name="Arizona State Sun Devils at Arizona Wildcats 2 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Arizona State Sun Devils at Arizona Wildcats 2 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-e63fbf9b5f623d9208db.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="11" tvg-id="Live.Event.us" tvg-name="New York Giants at Indianapolis Colts 1 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",New York Giants at Indianapolis Colts 1 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c73c19bd33c021306bcf.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="12" tvg-id="Football.Dummy.us" tvg-name="Baylor Bears at Houston Cougars 1 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Baylor Bears at Houston Cougars 1 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-ac33b2cf015edcefca25.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="12" tvg-id="Live.Event.us" tvg-name="New York Giants at Indianapolis Colts 2 | american-football (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",New York Giants at Indianapolis Colts 2 | american-football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-f8a7404ad32150fd9410.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="13" tvg-id="Football.Dummy.us" tvg-name="Baylor Bears at Houston Cougars 2 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Baylor Bears at Houston Cougars 2 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-b5f7dff14c989e76a53e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="Valencia vs. Osasuna 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Valencia vs. Osasuna 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-81bcdf935e621b05ad1a.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="Portland Timbers vs. FC Dallas 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Portland Timbers vs. FC Dallas 1 | Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-e1cadcd6764459c13086.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="Valencia vs. Osasuna 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Valencia vs. Osasuna 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e37bc293119beefcee21.m3u8?cdn=1
+https://sportsbite.org/selfhost/cdn/s-82f0f311d814c2aa4627.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="Sassuolo vs. Napoli 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sassuolo vs. Napoli 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-2a3945e3da35cc74a4e0.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="Sassuolo vs. Napoli 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sassuolo vs. Napoli 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-cc96d1b0d19933091b91.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="Brighton & Hove Albion vs. Newcastle United 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Brighton & Hove Albion vs. Newcastle United 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-e4cd7c228bee65394e6e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="Brighton & Hove Albion vs. Newcastle United 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Brighton & Hove Albion vs. Newcastle United 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-a8d3999b255dacc64cbc.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="Brighton & Hove Albion vs. Newcastle United 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Brighton & Hove Albion vs. Newcastle United 3 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-2113df4976af791c1f42.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="Brighton & Hove Albion vs. Newcastle United 4 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Brighton & Hove Albion vs. Newcastle United 4 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-c721fbe14ae29c6a89f5.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="Crystal Palace vs. Hull City 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Crystal Palace vs. Hull City 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-d6aacf0284103492ba81.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="22" tvg-id="Soccer.Dummy.us" tvg-name="Crystal Palace vs. Hull City 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Crystal Palace vs. Hull City 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-43f3f2ed7e28254f139d.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="23" tvg-id="Soccer.Dummy.us" tvg-name="Crystal Palace vs. Hull City 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Crystal Palace vs. Hull City 3 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-f8f8b2503598d302a616.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="24" tvg-id="Soccer.Dummy.us" tvg-name="Fulham vs. AFC Bournemouth 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Fulham vs. AFC Bournemouth 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-cc2bc457f82fae8e2414.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="25" tvg-id="Soccer.Dummy.us" tvg-name="Fulham vs. AFC Bournemouth 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Fulham vs. AFC Bournemouth 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-6ec221c3b1844aa2554f.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="26" tvg-id="Soccer.Dummy.us" tvg-name="Fulham vs. AFC Bournemouth 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Fulham vs. AFC Bournemouth 3 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-9456ab7ad8d806dd904c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="27" tvg-id="Soccer.Dummy.us" tvg-name="Sunderland vs. Tottenham Hotspur 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sunderland vs. Tottenham Hotspur 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-f7ec606ff3b872f7a43b.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="28" tvg-id="Soccer.Dummy.us" tvg-name="Sunderland vs. Tottenham Hotspur 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sunderland vs. Tottenham Hotspur 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-1053113c7e3bc635bf89.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="29" tvg-id="Soccer.Dummy.us" tvg-name="Sunderland vs. Tottenham Hotspur 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sunderland vs. Tottenham Hotspur 3 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-ea56552a1a7bbb064945.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="30" tvg-id="Soccer.Dummy.us" tvg-name="Sunderland vs. Tottenham Hotspur 4 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sunderland vs. Tottenham Hotspur 4 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-79265e7866334ac9065f.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="SC Freiburg vs. RB Leipzig 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",SC Freiburg vs. RB Leipzig 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-120d7d91d8c72a8694d5.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="32" tvg-id="Soccer.Dummy.us" tvg-name="Deportivo vs. Barcelona 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Deportivo vs. Barcelona 1 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-b14968b12f088b93bbc6.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="33" tvg-id="Soccer.Dummy.us" tvg-name="Deportivo vs. Barcelona 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Deportivo vs. Barcelona 2 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-1535e45eddd5354bb29e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="34" tvg-id="Soccer.Dummy.us" tvg-name="Deportivo vs. Barcelona 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Deportivo vs. Barcelona 3 | Football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-9d0110a84b67f38ed540.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="35" tvg-id="Racing.Dummy.us" tvg-name="Qatar Grand Prix - Race 1 | Motorsports (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Qatar Grand Prix - Race 1 | Motorsports (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-5957834e5cdae07f45c8.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="36" tvg-id="Racing.Dummy.us" tvg-name="Qatar Grand Prix - Race 2 | Motorsports (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Qatar Grand Prix - Race 2 | Motorsports (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-f39444f7f29afb7b76c7.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="37" tvg-id="Racing.Dummy.us" tvg-name="Qatar Grand Prix - Race 3 | Motorsports (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Qatar Grand Prix - Race 3 | Motorsports (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-4437240d4738e6022854.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="38" tvg-id="Racing.Dummy.us" tvg-name="Qatar Grand Prix - Race 4 | Motorsports (BITESTRM)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",Qatar Grand Prix - Race 4 | Motorsports (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-30b88df189cd5a2c3d8a.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="39" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs Arsenal 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs Arsenal 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-b9f35119c04c9d358ef0.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="40" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs Arsenal 2 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs Arsenal 2 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0de27f26564545abf68b.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="41" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs Arsenal 3 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs Arsenal 3 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-51377e6162e98d3afacf.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="42" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs Arsenal 4 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs Arsenal 4 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-1dc33f8d1daee86fce23.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="43" tvg-id="Soccer.Dummy.us" tvg-name="Monza vs AS Roma 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Monza vs AS Roma 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-e313c7735ec1b175bc85.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="44" tvg-id="Soccer.Dummy.us" tvg-name="Villarreal vs Celta Vigo 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Villarreal vs Celta Vigo 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-848a84bc79394e2a9def.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="45" tvg-id="Soccer.Dummy.us" tvg-name="Bayer Leverkusen vs Borussia Dortmund 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Bayer Leverkusen vs Borussia Dortmund 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-080f294d99ceb9f8514c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="46" tvg-id="Soccer.Dummy.us" tvg-name="Bayer Leverkusen vs Borussia Dortmund 2 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Bayer Leverkusen vs Borussia Dortmund 2 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-2c35d2768d7f8125b231.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="47" tvg-id="Soccer.Dummy.us" tvg-name="Juventus vs Como 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Juventus vs Como 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-b4d58c0adee16dbeed3c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="48" tvg-id="Soccer.Dummy.us" tvg-name="Juventus vs Como 2 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Juventus vs Como 2 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-833f9a369db890257c82.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="49" tvg-id="Soccer.Dummy.us" tvg-name="AS Monaco vs Lyon 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",AS Monaco vs Lyon 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-d7cfd00f1c471c47a438.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="50" tvg-id="Soccer.Dummy.us" tvg-name="AS Monaco vs Lyon 2 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",AS Monaco vs Lyon 2 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-a0fe9a1d0ab0e4ab4912.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="51" tvg-id="Soccer.Dummy.us" tvg-name="Sevilla vs Real Sociedad 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sevilla vs Real Sociedad 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-0d5595e3abe179e7c102.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="52" tvg-id="Soccer.Dummy.us" tvg-name="Sevilla vs Real Sociedad 2 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Sevilla vs Real Sociedad 2 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-f56ef58d851b358dd916.m3u8?cdn=1
