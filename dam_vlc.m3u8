@@ -1,1 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[NBL] Adelaide 36ers vs South East Melbourne Phoenix (DAM)" tvg-logo="/img/cards/nbl/401875308.jpg?v=3nf" group-title="Live Events",[NBL] Adelaide 36ers vs South East Melbourne Phoenix (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-au-nbl-401875308
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-au-nbl-401875308
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nbl/2026-12-02/adl-pnx/playlist.m3u8?tk=e_cvepMeazWzGpHFk4ukaA&e=1796243762
