@@ -1,1 +1,11 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[NBL] Cairns Taipans vs Brisbane Bullets (DAM)" tvg-logo="/img/cards/nbl/401875322.jpg?v=3nf" group-title="Live Events",[NBL] Cairns Taipans vs Brisbane Bullets (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-au-nbl-401875322
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-au-nbl-401875322
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nbl/2026-12-12/cns-bri/playlist.m3u8?tk=7q68v6JxL1qNPGtR5TODJw&e=1797103867
+#EXTINF:-1 tvg-chno="2" tvg-id="Live.Event.us" tvg-name="[NBL] Melbourne United vs Tasmania JackJumpers (DAM)" tvg-logo="/img/cards/nbl/401875316.jpg?v=3nf" group-title="Live Events",[NBL] Melbourne United vs Tasmania JackJumpers (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-au-nbl-401875316
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-au-nbl-401875316
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nbl/2026-12-12/mel-tas/playlist.m3u8?tk=ArBEbZvrJX6NwdSb-irJhQ&e=1797103868
