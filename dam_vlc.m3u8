@@ -1,11 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NFL.Dummy.us" tvg-name="[National Football League] Green Bay Packers vs Buffalo Bills (DAM)" tvg-logo="/img/cards/nfl/401873122.jpg?v=img3nf" group-title="Football",[National Football League] Green Bay Packers vs Buffalo Bills (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401873122
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401873122
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Juventus vs Monza (DAM)" tvg-logo="/img/cards/ita.1/401874783.jpg?v=light1nf" group-title="Live Events",[Serie A] Juventus vs Monza (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-0917ecea4e
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-0917ecea4e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nfl/2026-12-13/buf-gb/playlist.m3u8?tk=7Zel7N_ibYYO63Jrt77q_Q&e=1797264996
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Sacramento Kings vs New Orleans Pelicans (DAM)" tvg-logo="/img/cards/nba/401910103.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Sacramento Kings vs New Orleans Pelicans (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910103
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910103
+https://messi.damitv.st/live-hls/channel/seriea/2026-12-14/juv-mon/playlist.m3u8?tk=puU4p_HnWfYOnx9hznFLDg&e=1797329428
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Tottenham Hotspur (DAM)" tvg-logo="/img/cards/eng.1/401879205.jpg?v=grn2nf" group-title="Live Events",[Premier League] Hull City vs Tottenham Hotspur (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-165ad2d217
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-165ad2d217
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=7Zel7N_ibYYO63Jrt77q_Q&e=1797264996
+https://messi.damitv.st/live-hls/channel/pl/2026-12-14/hul-tot/playlist.m3u8?tk=puU4p_HnWfYOnx9hznFLDg&e=1797329428
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Celta Vigo (DAM)" tvg-logo="/img/cards/esp.1/401882772.jpg?v=3nf" group-title="Live Events",[LaLiga] Espanyol vs Celta Vigo (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-3ded9fdcf2
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-3ded9fdcf2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/laliga/2026-12-14/esp-cel/playlist.m3u8?tk=puU4p_HnWfYOnx9hznFLDg&e=1797329428
