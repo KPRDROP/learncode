@@ -1,21 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] PSV Eindhoven vs Telstar (DAM)" tvg-logo="/img/cards/ned.1/401875514.jpg?v=3nf" group-title="Live Events",[Eredivisie] PSV Eindhoven vs Telstar (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-5b1752de91
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-5b1752de91
+#EXTINF:-1 tvg-chno="1" tvg-id="NFL.Dummy.us" tvg-name="[National Football League] Green Bay Packers vs Buffalo Bills (DAM)" tvg-logo="/img/cards/nfl/401873122.jpg?v=img3nf" group-title="Football",[National Football League] Green Bay Packers vs Buffalo Bills (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401873122
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401873122
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/eredivisie/2026-12-13/psv-tel/playlist.m3u8?tk=tzUhAsBATOy-aGfmm1Q2Eg&e=1797209080
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Lazio vs AS Roma (DAM)" tvg-logo="/img/cards/ita.1/401875007.jpg?v=light1nf" group-title="Live Events",[Serie A] Lazio vs AS Roma (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-02090118aa
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-02090118aa
+https://messi.damitv.st/live-hls/channel/nfl/2026-12-13/buf-gb/playlist.m3u8?tk=7Zel7N_ibYYO63Jrt77q_Q&e=1797264996
+#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Sacramento Kings vs New Orleans Pelicans (DAM)" tvg-logo="/img/cards/nba/401910103.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Sacramento Kings vs New Orleans Pelicans (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910103
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910103
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/seriea/2026-12-13/laz-roma/playlist.m3u8?tk=r819-PS857F7W80IycQZ-A&e=1797209081
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Women's Super League] Crystal Palace vs Manchester City (DAM)" tvg-logo="/img/cards/eng.1/401879207.jpg?v=grn2nf" group-title="Live Events",[Women's Super League] Crystal Palace vs Manchester City (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-fc25cd9e8a
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-fc25cd9e8a
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/pl/2026-12-13/cry-mun/playlist.m3u8?tk=r819-PS857F7W80IycQZ-A&e=1797209081
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Atlético Madrid vs Valencia (DAM)" tvg-logo="/img/cards/esp.1/401882776.jpg?v=3nf" group-title="Live Events",[LaLiga] Atlético Madrid vs Valencia (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-3d6cd2afaa
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-3d6cd2afaa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/laliga/2026-12-13/atm-val/playlist.m3u8?tk=Ph37E0JutGXmtuEVJH20rw&e=1797209084
+https://messi.damitv.st/live-hls/channel/nba/2026-12-13/no-sac/playlist.m3u8?tk=7Zel7N_ibYYO63Jrt77q_Q&e=1797264996
