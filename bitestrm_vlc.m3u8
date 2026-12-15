@@ -1,191 +1,91 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NFL.Dummy.us" tvg-name="Pittsburgh Steelers at Jacksonville Jaguars 1 | American Football (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",Pittsburgh Steelers at Jacksonville Jaguars 1 | American Football (BITESTRM)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs. Bradford City 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs. Bradford City 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-80d74db7a0e9585573e1.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="2" tvg-id="NFL.Dummy.us" tvg-name="Pittsburgh Steelers at Jacksonville Jaguars 2 | American Football (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",Pittsburgh Steelers at Jacksonville Jaguars 2 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-a22f0fb7614b9a34c2ea.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="Manchester City vs. Bradford City 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Manchester City vs. Bradford City 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-727b5f2eefb28bc88d0b.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="3" tvg-id="NFL.Dummy.us" tvg-name="Pittsburgh Steelers at Jacksonville Jaguars 3 | American Football (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",Pittsburgh Steelers at Jacksonville Jaguars 3 | American Football (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-4ff79f2a36cf3bfd6e87.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="Bologna vs. Palermo 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Bologna vs. Palermo 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-76c6c8f33cb63891d223.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Toronto Raptors vs. Charlotte Hornets 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Toronto Raptors vs. Charlotte Hornets 1 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-9728453a06f48d06e6f0.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="Bologna vs. Palermo 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Bologna vs. Palermo 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-d24ca27ceae576b95ad1.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Toronto Raptors vs. Charlotte Hornets 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Toronto Raptors vs. Charlotte Hornets 2 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-6cb76d63e64e231e2d7d.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="Bologna vs. Palermo 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Bologna vs. Palermo 3 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-1af5f5330ca9bcb48c55.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="6" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Toronto Raptors vs. Charlotte Hornets 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Toronto Raptors vs. Charlotte Hornets 3 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-6f7edc98f6ce4f27d5c9.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="Antequera CF vs. Villarreal 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Antequera CF vs. Villarreal 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-f82010ebb3ac4f686781.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="7" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Brooklyn Nets vs. Detroit Pistons 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Brooklyn Nets vs. Detroit Pistons 1 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-0498607399867513d638.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="Antequera CF vs. Villarreal 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Antequera CF vs. Villarreal 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-cb51203b5ce51b28f576.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="8" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Brooklyn Nets vs. Detroit Pistons 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Brooklyn Nets vs. Detroit Pistons 2 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-e7c6212dd6f5d5e40126.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="Antequera CF vs. Villarreal 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Antequera CF vs. Villarreal 3 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-2874409656f3af842580.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Brooklyn Nets vs. Detroit Pistons 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Brooklyn Nets vs. Detroit Pistons 3 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-087490f16e3da5c7b1b9.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="FC Cartagena vs. Sevilla 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",FC Cartagena vs. Sevilla 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-ed66836a984ccb63be34.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Philadelphia 76ers vs. Orlando Magic 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Philadelphia 76ers vs. Orlando Magic 1 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-94dd2f32f0cc1d46bd5e.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="FC Cartagena vs. Sevilla 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",FC Cartagena vs. Sevilla 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-b9e9bc5b1b473d9ac8d4.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="11" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Philadelphia 76ers vs. Orlando Magic 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Philadelphia 76ers vs. Orlando Magic 2 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-f97b7a204492d4b0e665.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="FC Cartagena vs. Sevilla 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",FC Cartagena vs. Sevilla 3 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-093e083cc6c661bf196e.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="12" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Philadelphia 76ers vs. Orlando Magic 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Philadelphia 76ers vs. Orlando Magic 3 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-a4ffa33be60d4f7fa003.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="Real Zaragoza vs. Barcelona 1 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Real Zaragoza vs. Barcelona 1 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-3447402c34034f443f39.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="13" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Washington Wizards vs. Boston Celtics 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Washington Wizards vs. Boston Celtics 1 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-a62c44cf5d7ccfb34b11.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="Real Zaragoza vs. Barcelona 2 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Real Zaragoza vs. Barcelona 2 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-fea0b8f1fa2e492d0b79.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="14" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Washington Wizards vs. Boston Celtics 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Washington Wizards vs. Boston Celtics 2 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-98701083a007c082fe1c.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="Real Zaragoza vs. Barcelona 3 | Football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Real Zaragoza vs. Barcelona 3 | Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-0934aa29cbf88e5f96e0.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="15" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Washington Wizards vs. Boston Celtics 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Washington Wizards vs. Boston Celtics 3 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-565634d0935c50f8d6b3.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="15" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Florida Panthers vs Boston Bruins 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Florida Panthers vs Boston Bruins 1 | hockey (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-8b55aedecf0a65d8891d.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="16" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Miami Heat vs. Chicago Bulls 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Miami Heat vs. Chicago Bulls 1 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-706bb845130337f1e6fc.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="16" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Calgary Flames vs Buffalo Sabres 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Calgary Flames vs Buffalo Sabres 1 | hockey (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-d0f5770907247668d3c2.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="17" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Miami Heat vs. Chicago Bulls 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Miami Heat vs. Chicago Bulls 2 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-aece38dce57c3aa0eb35.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="17" tvg-id="Ice.Hockey.Dummy.us" tvg-name="New York Rangers vs New Jersey Devils 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",New York Rangers vs New Jersey Devils 1 | hockey (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e4000be331565c9d3d41.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="18" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Miami Heat vs. Chicago Bulls 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Miami Heat vs. Chicago Bulls 3 | Basketball (BITESTRM)
+https://sportsbite.org/selfhost/cdn/s-f6a65423c55d88880c03.m3u8?cdn=1
+#EXTINF:-1 tvg-chno="18" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Carolina Hurricanes vs Columbus Blue Jackets 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Carolina Hurricanes vs Columbus Blue Jackets 1 | hockey (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-067f74ff094b9b6da34f.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="19" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Milwaukee Bucks vs. Dallas Mavericks 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Milwaukee Bucks vs. Dallas Mavericks 1 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-bc6f9236ccdd93c3a1bb.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="20" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Milwaukee Bucks vs. Dallas Mavericks 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Milwaukee Bucks vs. Dallas Mavericks 2 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c7e469069ca9e879f35e.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="21" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Milwaukee Bucks vs. Dallas Mavericks 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Milwaukee Bucks vs. Dallas Mavericks 3 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-3f1f55cc54c9af173562.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="22" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Golden State Warriors vs. Memphis Grizzlies 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Golden State Warriors vs. Memphis Grizzlies 1 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-c4bdc5aaab9e35aadc8e.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="23" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Golden State Warriors vs. Memphis Grizzlies 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Golden State Warriors vs. Memphis Grizzlies 2 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-b1ed74b7309ef63e9519.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="24" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Golden State Warriors vs. Memphis Grizzlies 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Golden State Warriors vs. Memphis Grizzlies 3 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-e0f30820cebc0a810738.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="25" tvg-id="NBA.Basketball.Dummy.us" tvg-name="New York Knicks vs. Houston Rockets 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",New York Knicks vs. Houston Rockets 1 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-6ad1774199838f3fea2d.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="26" tvg-id="NBA.Basketball.Dummy.us" tvg-name="New York Knicks vs. Houston Rockets 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",New York Knicks vs. Houston Rockets 2 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-aad8e8b87b6021759354.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="27" tvg-id="NBA.Basketball.Dummy.us" tvg-name="New York Knicks vs. Houston Rockets 3 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",New York Knicks vs. Houston Rockets 3 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-4e671d31eff6e80fd6f1.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="28" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Atlanta Hawks vs. Phoenix Suns 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Atlanta Hawks vs. Phoenix Suns 1 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-1228863111505a383207.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="29" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Atlanta Hawks vs. Phoenix Suns 2 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Atlanta Hawks vs. Phoenix Suns 2 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-5cefa6018debe063e4ca.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="30" tvg-id="NBA.Basketball.Dummy.us" tvg-name="Minnesota Timberwolves vs. Utah Jazz 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",Minnesota Timberwolves vs. Utah Jazz 1 | Basketball (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-4f9e8de6db3918f10f82.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="31" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Florida Panthers vs Philadelphia Flyers 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Florida Panthers vs Philadelphia Flyers 1 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-fb217b025a1dec8295e1.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="32" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Florida Panthers vs Philadelphia Flyers 2 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Florida Panthers vs Philadelphia Flyers 2 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-359594b5e27456ed4c54.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="33" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Florida Panthers vs Philadelphia Flyers 3 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Florida Panthers vs Philadelphia Flyers 3 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-043d6ac23aacfc2e2147.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="34" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Edmonton Oilers vs Montreal Canadiens 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Edmonton Oilers vs Montreal Canadiens 1 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-5880e7c6bc49cc44e909.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="35" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Edmonton Oilers vs Montreal Canadiens 2 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Edmonton Oilers vs Montreal Canadiens 2 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-36061d8980c5c0189395.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="36" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Edmonton Oilers vs Montreal Canadiens 3 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Edmonton Oilers vs Montreal Canadiens 3 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-69c2b1389fa9e0a151ba.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="37" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Utah Mammoth vs Colorado Avalanche 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Utah Mammoth vs Colorado Avalanche 1 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-b950884edb2c2c19a01f.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="38" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Vancouver Canucks vs San Jose Sharks 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Vancouver Canucks vs San Jose Sharks 1 | hockey (BITESTRM)
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-#EXTVLCOPT:http-origin=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-a0f5c40667cb2962c795.m3u8?cdn=1
+https://sportsbite.org/selfhost/cdn/s-d223b9d9eb945213082e.m3u8?cdn=1
