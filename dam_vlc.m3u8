@@ -1,1 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Carabao Cup] Crystal Palace vs Sunderland (DAM)" tvg-logo="/img/cards/m/006dc1faaf0d20fe.jpg?v=3nf.t4l" group-title="Live Events",[Carabao Cup] Crystal Palace vs Sunderland (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-6f914ecc3c
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-6f914ecc3c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/carabao-cup/2026-12-16/cry-sun/playlist.m3u8?tk=57tVo4-Ux_2a1b62FFXTIA&e=1797490067
