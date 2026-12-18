@@ -1,1 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Denver Nuggets vs Atlanta Hawks (DAM)" tvg-logo="/img/cards/nba/401910132.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Denver Nuggets vs Atlanta Hawks (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910132
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910132
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nba/2026-12-17/atl-den/playlist.m3u8?tk=EoXhwoLS83PrdIkEN_kg0w&e=1797612411
+#EXTINF:-1 tvg-chno="2" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Utah Mammoth vs Carolina Hurricanes (DAM)" tvg-logo="/img/cards/nhl/401892953.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Utah Mammoth vs Carolina Hurricanes (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401892953
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401892953
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-17/car-uta/playlist.m3u8?tk=ExrvobQvIpLIc0i12Gpnow&e=1797612412
+#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Wrestling] TNA Impact (DAM)" tvg-logo="/img/x/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="Live Events",[Wrestling] TNA Impact (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-fight-ppv-33843
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-fight-ppv-33843
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/tna/2026-12-17/playlist.m3u8?tk=ExrvobQvIpLIc0i12Gpnow&e=1797612412
