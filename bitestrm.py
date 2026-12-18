@@ -42,20 +42,12 @@ TOKEN_URL_RE = re.compile(r'^(/k/[A-Za-z0-9_\-]+)$', re.MULTILINE)
 
 
 def process_stream(variant_path: str) -> str:
-    """
-    Convert an m3u8 variant path (e.g. /v/gUAaXSNPP8FwtOyVmaSMVRToiN8Zsg_YPhxTB2oFd5xb4IJ-XiM)
-    into a fully playable absolute URL.
-    """
     if variant_path.startswith("http"):
         return variant_path
     return urljoin(BASE_URL, variant_path.lstrip("/"))
 
 
 def extract_playable_from_token(token_html: str) -> str | None:
-    """
-    Parse the HTML returned by the /k/<token> page and find the playable
-    m3u8 variant URL (e.g. /v/...).
-    """
     if not token_html:
         return None
 
@@ -75,10 +67,6 @@ def extract_playable_from_token(token_html: str) -> str | None:
 
 
 async def resolve_event_stream(watch_url: str) -> str | None:
-    """
-    Given an event watch URL (https://sportsbite.org/watch/<slug>),
-    follow it to the /k/<token> page and extract the playable /v/... m3u8 URL.
-    """
     if not (r := await network.request(watch_url, log=log)):
         return None
 
