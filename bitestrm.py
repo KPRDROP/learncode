@@ -32,60 +32,82 @@ VLC_FILE = "bitestrm_vlc.m3u8"
 TIVIMATE_FILE = "bitestrm_tivimate.m3u8"
 
 
-# --- Regex patterns for parsing HTML / m3u8 ---
-WATCH_LINK_RE = re.compile(r'href="(/watch/[^"?#]+)"')
-M3U8_VARIANT_RE = re.compile(r'^(/v/[A-Za-z0-9_\-]+)$', re.MULTILINE)
-M3U8_ABS_RE = re.compile(
-    r'^(https?://[^\s|]+?\.m3u8(?:\?[^\s|]*)?)$', re.MULTILINE
+# --- Regex patterns ---
+# /v/<token> — the real playable variant path (does NOT need .m3u8 extension)
+VARIANT_PATH_RE = re.compile(r'(?<![\w/])/v/([A-Za-z0-9_\-]+)')
+
+# href="/k/<token>" — the token link inside the watch page
+TOKEN_LINK_RE = re.compile(r'href="(/k/[A-Za-z0-9_\-]+)"')
+
+# Fallback: relative m3u8 path that is NOT the decoy _ds/all-streams.m3u8
+FALLBACK_M3U8_RE = re.compile(
+    r'(["\'])(/[A-Za-z0-9_\-/]+\.m3u8(?:\?[^\s"\']*)?)\1'
 )
-TOKEN_URL_RE = re.compile(r'^(/k/[A-Za-z0-9_\-]+)$', re.MULTILINE)
+
+# Things we must never treat as a stream
+BLOCKED_PATH_FRAGMENTS = ("_ds/all-streams", "/all-streams.m3u8")
+
+
+def _is_blocked(url: str) -> bool:
+    return any(frag in url for frag in BLOCKED_PATH_FRAGMENTS)
 
 
 def process_stream(variant_path: str) -> str:
+    """Turn a relative path like /v/abc123 into an absolute URL."""
     if variant_path.startswith("http"):
         return variant_path
     return urljoin(BASE_URL, variant_path.lstrip("/"))
 
 
 def extract_playable_from_token(token_html: str) -> str | None:
+    """
+    Parse the HTML returned by the /k/<token> page and find the playable
+    variant URL (e.g. /v/gUAaXSNPP8FwtOyVmaSMVRToiN8Zsg_YPhxTB2oFd5xb4IJ-XiM).
+
+    NOTE: the variant path does NOT end in .m3u8.
+    """
     if not token_html:
         return None
 
-    # First, try to find the /v/... variant path directly
-    if m := M3U8_VARIANT_RE.search(token_html):
-        return process_stream(m.group(1))
+    # 1) Primary: /v/<token>
+    if m := VARIANT_PATH_RE.search(token_html):
+        variant = f"/v/{m.group(1)}"
+        if not _is_blocked(variant):
+            return process_stream(variant)
 
-    # Fallback: any absolute m3u8 URL embedded
-    if m := M3U8_ABS_RE.search(token_html):
-        return m.group(1)
-
-    # Fallback: a relative .m3u8 path
-    if m := re.search(r'(["\'])(/[^\s"\']+\.m3u8(?:\?[^\s"\']*)?)\1', token_html):
-        return process_stream(m.group(2))
+    # 2) Fallback: a relative .m3u8, but NOT the decoy
+    if m := FALLBACK_M3U8_RE.search(token_html):
+        path = m.group(2)
+        if not _is_blocked(path):
+            return process_stream(path)
 
     return None
 
 
 async def resolve_event_stream(watch_url: str) -> str | None:
+    """
+    Given https://sportsbite.org/watch/<slug>:
+      1. GET the watch page.
+      2. Find href="/k/<token>".
+      3. GET the token page.
+      4. Extract /v/<variant>.
+      5. Return https://sportsbite.org/v/<variant>.
+    """
     if not (r := await network.request(watch_url, log=log)):
         return None
 
     watch_html = r.text or ""
 
-    # Find the /k/<token> link inside the watch page
     token_path = None
-    if m := TOKEN_URL_RE.search(watch_html):
+    if m := TOKEN_LINK_RE.search(watch_html):
         token_path = m.group(1)
-    else:
-        # Fallback: look for any href="/k/..."
-        if m := re.search(r'href="(/k/[A-Za-z0-9_\-]+)"', watch_html):
-            token_path = m.group(1)
 
     if not token_path:
-        # Some pages may already embed the /v/... variant directly
+        # Last-ditch: maybe the watch page already exposes a /v/ variant
         if playable := extract_playable_from_token(watch_html):
-            return playable
-        log.warning(f"No token URL found on {watch_url}")
+            if not _is_blocked(playable):
+                return playable
+        log.warning(f"No /k/ token link found on {watch_url}")
         return None
 
     token_url = urljoin(BASE_URL, token_path.lstrip("/"))
@@ -96,8 +118,8 @@ async def resolve_event_stream(watch_url: str) -> str | None:
     token_html = tr.text or ""
 
     playable = extract_playable_from_token(token_html)
-    if not playable:
-        log.warning(f"No playable m3u8 found at {token_url}")
+    if not playable or _is_blocked(playable):
+        log.warning(f"No playable /v/ variant found at {token_url}")
         return None
 
     return playable
@@ -163,8 +185,6 @@ async def get_events(cached_keys: KeysView[str]) -> dict[str, dict[str, str | fl
 
             tvg_id, logo = leagues.get_tvg_info(sport, name)
 
-            # Build the event's watch URL from the event title.
-            # The site uses /watch/<slug> where slug is lowercase, hyphenated.
             slug = re.sub(r"[^a-z0-9]+", "-", str(name).lower()).strip("-")
             watch_url = urljoin(BASE_URL, f"watch/{slug}")
 
@@ -195,7 +215,6 @@ async def get_events(cached_keys: KeysView[str]) -> dict[str, dict[str, str | fl
 
 
 def _display_name(key: str) -> str:
-    """Convert internal key to display name."""
     if key.startswith("[") and "] " in key:
         sport_part, rest = key[1:].split("] ", 1)
         return f"{rest.rsplit(' ', 1)[0]} | {sport_part} ({TAG})"
@@ -203,7 +222,6 @@ def _display_name(key: str) -> str:
 
 
 def write_vlc_file(events: dict[str, dict[str, str | float]]) -> None:
-    """Write VLC-style M3U8 playlist with EXTVLCOPT headers."""
     try:
         with open(VLC_FILE, "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n")
@@ -231,7 +249,6 @@ def write_vlc_file(events: dict[str, dict[str, str | float]]) -> None:
 
 
 def write_tivimate_file(events: dict[str, dict[str, str | float]]) -> None:
-    """Write TiviMate-style M3U8 playlist with pipe-delimited headers."""
     try:
         encoded_ua = quote(USER_AGENT, safe="")
         encoded_ref = quote(REFERER, safe="")
@@ -287,7 +304,6 @@ async def scrape() -> None:
 
     CACHE_FILE.write(urls)
 
-    # Generate the two output playlists
     write_vlc_file(urls)
     write_tivimate_file(urls)
 
