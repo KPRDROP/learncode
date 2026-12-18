@@ -1,11 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Frosinone vs Lazio (DAM)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/seriea/18122026SERIEAFROSINONEVSLAZIOY2026M/18122026SERIEAFROSINONEVSLAZIOY2026M-hero-v2-en.jpg" group-title="Live Events",[Serie A] Frosinone vs Lazio (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-610cd1b5ee
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-610cd1b5ee
+#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Alabama Crimson Tide vs Cincinnati Bearcats (DAM)" tvg-logo="/img/cards/college-football/401874406.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Alabama Crimson Tide vs Cincinnati Bearcats (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874406
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874406
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/seriea/2026-12-18/fro-laz/playlist.m3u8?tk=QYZoRJduM57t5PaFyrCFCA&e=1797658422
-#EXTINF:-1 tvg-chno="2" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Ottawa Senators vs Chicago Blackhawks (DAM)" tvg-logo="/img/cards/nhl/401891810.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Ottawa Senators vs Chicago Blackhawks (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401891810
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401891810
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-18/cin-ala/playlist.m3u8?tk=MrddPOJIK-6lgz3WCAIJOQ&e=1797673507
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Bayern Munich vs Werder Bremen (DAM)" tvg-logo="/img/cards/ger.1/401884700.jpg?v=3nf" group-title="Live Events",[Bundesliga] Bayern Munich vs Werder Bremen (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-19c64dbcc2
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-19c64dbcc2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-18/chi-ott/playlist.m3u8?tk=mVDs3AQWiXDJwayCo_xzgg&e=1797658423
+https://messi.damitv.st/live-hls/channel/bundesliga/2026-12-18/bay-svw/playlist.m3u8?tk=MrddPOJIK-6lgz3WCAIJOQ&e=1797673507
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Lecce vs Internazionale (DAM)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/seriea/18122026SERIEALECCEVSINTERY2026M/18122026SERIEALECCEVSINTERY2026M-hero-v2-en.jpg" group-title="Live Events",[Serie A] Lecce vs Internazionale (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-53d760afca
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-53d760afca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/seriea/2026-12-18/lec-int/playlist.m3u8?tk=A7MUSUOUVNn7Ny71WrEDqg&e=1797673508
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] West Bromwich Albion vs Sheffield United (DAM)" tvg-logo="/img/cards/eng.2/401880078.jpg?v=3nf" group-title="Live Events",[Championship] West Bromwich Albion vs Sheffield United (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-3220c55902
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-3220c55902
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/efl-championship/2026-12-18/wba-shu/playlist.m3u8?tk=-oyi5iZPryHjhRVVAQZIsA&e=1797673510
