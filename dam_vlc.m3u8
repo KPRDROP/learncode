@@ -1,11 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] NEC Nijmegen vs ADO Den Haag (DAM)" tvg-logo="/img/cards/ned.1/401875506.jpg?v=3nf" group-title="Live Events",[Eredivisie] NEC Nijmegen vs ADO Den Haag (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-1dda87bab7
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-1dda87bab7
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Celta Vigo vs Atlético Madrid (DAM)" tvg-logo="/img/cards/esp.1/401882764.jpg?v=3nf" group-title="Live Events",[LaLiga] Celta Vigo vs Atlético Madrid (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-d3f5772fea
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-d3f5772fea
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/eredivisie/2026-12-20/nec-ado/playlist.m3u8?tk=2WT9EMmrCldhwGsF74GtIA&e=1797811051
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Bologna (DAM)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/seriea/20122026SERIEAFIORENTINAVSBOLOGNAY2026M/20122026SERIEAFIORENTINAVSBOLOGNAY2026M-hero-v2-en.jpg" group-title="Live Events",[Serie A] Fiorentina vs Bologna (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-30c951c31c
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-30c951c31c
+https://messi.damitv.st/live-hls/channel/laliga/2026-12-20/cel-atm/playlist.m3u8?tk=VM0byDaQFpacWlIJZMTnVg&e=1797829802
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Arsenal vs Manchester United (DAM)" tvg-logo="/img/cards/eng.1/401879204.jpg?v=grn2nf" group-title="Live Events",[Premier League] Arsenal vs Manchester United (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-80c28f6966
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-80c28f6966
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/seriea/2026-12-20/fio-bol/playlist.m3u8?tk=2WT9EMmrCldhwGsF74GtIA&e=1797811051
+https://messi.damitv.st/live-hls/channel/pl/2026-12-20/ars-mun/playlist.m3u8?tk=Pki0Js6Po1VeRbDsu-ZaxQ&e=1797829811
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] 1. FC Union Berlin vs TSG Hoffenheim (DAM)" tvg-logo="/img/cards/ger.1/401884694.jpg?v=3nf" group-title="Live Events",[Bundesliga] 1. FC Union Berlin vs TSG Hoffenheim (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-005b2481d3
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-005b2481d3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/bundesliga/2026-12-20/fcu-tsg/playlist.m3u8?tk=Pki0Js6Po1VeRbDsu-ZaxQ&e=1797829811
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Genoa vs Udinese (DAM)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/seriea/20122026SERIEAGENOAVSUDINESEY2026M/20122026SERIEAGENOAVSUDINESEY2026M-hero-v2-en.jpg" group-title="Live Events",[Serie A] Genoa vs Udinese (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-f7ca4bf024
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-f7ca4bf024
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/seriea/2026-12-20/gen-udi/playlist.m3u8?tk=rI4I8UQAnfGE-lNb6t80NA&e=1797829814
