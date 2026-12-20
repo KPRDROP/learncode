@@ -1,21 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men's Basketball] San Diego State Aztecs vs BYU Cougars (DAM)" tvg-logo="/img/cards/mens-college-basketball/401921677.jpg?v=3nf" group-title="Basketball",[NCAA Men's Basketball] San Diego State Aztecs vs BYU Cougars (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401921677
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401921677
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Eredivisie] NEC Nijmegen vs ADO Den Haag (DAM)" tvg-logo="/img/cards/ned.1/401875506.jpg?v=3nf" group-title="Live Events",[Eredivisie] NEC Nijmegen vs ADO Den Haag (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-1dda87bab7
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-1dda87bab7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/cbb/2026-12-19/byu-sdsu/playlist.m3u8?tk=bXPkzelafSUU8Pls2CAevA&e=1797789520
-#EXTINF:-1 tvg-chno="2" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Vancouver Canucks vs San Jose Sharks (DAM)" tvg-logo="/img/cards/nhl/401892969.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Vancouver Canucks vs San Jose Sharks (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401892969
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401892969
+https://messi.damitv.st/live-hls/channel/eredivisie/2026-12-20/nec-ado/playlist.m3u8?tk=2WT9EMmrCldhwGsF74GtIA&e=1797811051
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Bologna (DAM)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/seriea/20122026SERIEAFIORENTINAVSBOLOGNAY2026M/20122026SERIEAFIORENTINAVSBOLOGNAY2026M-hero-v2-en.jpg" group-title="Live Events",[Serie A] Fiorentina vs Bologna (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-30c951c31c
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-30c951c31c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-19/sj-van/playlist.m3u8?tk=LPROPzIHS5mT32otHvGGXQ&e=1797789521
-#EXTINF:-1 tvg-chno="3" tvg-id="Live.Event.us" tvg-name="[National Basketball League] Illawarra Hawks vs Melbourne United (DAM)" tvg-logo="/img/cards/nbl/401875334.jpg?v=3nf" group-title="Basketball",[National Basketball League] Illawarra Hawks vs Melbourne United (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401875334
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401875334
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nbl/2026-12-20/hwk-mel/playlist.m3u8?tk=LPROPzIHS5mT32otHvGGXQ&e=1797789521
-#EXTINF:-1 tvg-chno="4" tvg-id="Live.Event.us" tvg-name="[National Basketball League] Cairns Taipans vs Perth Wildcats (DAM)" tvg-logo="/img/cards/nbl/401875327.jpg?v=3nf" group-title="Basketball",[National Basketball League] Cairns Taipans vs Perth Wildcats (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401875327
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401875327
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nbl/2026-12-20/cns-per/playlist.m3u8?tk=LPROPzIHS5mT32otHvGGXQ&e=1797789521
+https://messi.damitv.st/live-hls/channel/seriea/2026-12-20/fio-bol/playlist.m3u8?tk=2WT9EMmrCldhwGsF74GtIA&e=1797811051
