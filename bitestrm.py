@@ -4,6 +4,7 @@ from typing import Any
 from urllib.parse import urljoin, quote
 import asyncio
 import re
+import json
 
 from utils import Cache, Time, get_logger, leagues, network
 
@@ -33,18 +34,25 @@ TIVIMATE_FILE = "bitestrm_tivimate.m3u8"
 
 
 # --- Regex patterns ---
-# /v/<token> — the real playable variant path (does NOT need .m3u8 extension)
-VARIANT_PATH_RE = re.compile(r'(?<![\w/])/v/([A-Za-z0-9_\-]+)')
 
-# href="/k/<token>" — the token link inside the watch page
-TOKEN_LINK_RE = re.compile(r'href="(/k/[A-Za-z0-9_\-]+)"')
+# Any /k/<token> occurrence anywhere in the HTML (href, script, JSON, etc.)
+TOKEN_ANY_RE = re.compile(r'/k/([A-Za-z0-9_\-]+)')
 
-# Fallback: relative m3u8 path that is NOT the decoy _ds/all-streams.m3u8
+# Primary: /v/<token> (the real playable variant — no .m3u8 extension required)
+VARIANT_PATH_RE = re.compile(r'/v/([A-Za-z0-9_\-]+)')
+
+# Fallback: relative .m3u8, excluding the decoy _ds/all-streams
 FALLBACK_M3U8_RE = re.compile(
     r'(["\'])(/[A-Za-z0-9_\-/]+\.m3u8(?:\?[^\s"\']*)?)\1'
 )
 
-# Things we must never treat as a stream
+# JSON-ish fields that could carry a token directly
+TOKEN_FIELD_RE = re.compile(
+    r'"(?:token|stream_?token|streamToken|k|key|stream_?key|streamKey)"'
+    r'\s*:\s*"([A-Za-z0-9_\-]{16,})"'
+)
+
+# Blocked decoy paths
 BLOCKED_PATH_FRAGMENTS = ("_ds/all-streams", "/all-streams.m3u8")
 
 
@@ -60,22 +68,16 @@ def process_stream(variant_path: str) -> str:
 
 
 def extract_playable_from_token(token_html: str) -> str | None:
-    """
-    Parse the HTML returned by the /k/<token> page and find the playable
-    variant URL (e.g. /v/gUAaXSNPP8FwtOyVmaSMVRToiN8Zsg_YPhxTB2oFd5xb4IJ-XiM).
-
-    NOTE: the variant path does NOT end in .m3u8.
-    """
     if not token_html:
         return None
 
-    # 1) Primary: /v/<token>
+    # 1) Primary — the m3u8 variant line: /v/<token>
     if m := VARIANT_PATH_RE.search(token_html):
         variant = f"/v/{m.group(1)}"
         if not _is_blocked(variant):
             return process_stream(variant)
 
-    # 2) Fallback: a relative .m3u8, but NOT the decoy
+    # 2) Fallback — relative .m3u8 (excluding the decoy)
     if m := FALLBACK_M3U8_RE.search(token_html):
         path = m.group(2)
         if not _is_blocked(path):
@@ -84,33 +86,46 @@ def extract_playable_from_token(token_html: str) -> str | None:
     return None
 
 
+def find_token_in_watch_html(watch_html: str) -> str | None:
+    if not watch_html:
+        return None
+
+    # 1) Any /k/<token> occurrence
+    if m := TOKEN_ANY_RE.search(watch_html):
+        return m.group(1)
+
+    # 2) JSON token field
+    if m := TOKEN_FIELD_RE.search(watch_html):
+        return m.group(1)
+
+    return None
+
+
 async def resolve_event_stream(watch_url: str) -> str | None:
-    """
-    Given https://sportsbite.org/watch/<slug>:
-      1. GET the watch page.
-      2. Find href="/k/<token>".
-      3. GET the token page.
-      4. Extract /v/<variant>.
-      5. Return https://sportsbite.org/v/<variant>.
-    """
     if not (r := await network.request(watch_url, log=log)):
         return None
 
     watch_html = r.text or ""
 
-    token_path = None
-    if m := TOKEN_LINK_RE.search(watch_html):
-        token_path = m.group(1)
+    # Maybe the page already contains a /v/ variant directly
+    if "v/" in watch_html:
+        direct = extract_playable_from_token(watch_html)
+        if direct and not _is_blocked(direct):
+            return direct
 
-    if not token_path:
-        # Last-ditch: maybe the watch page already exposes a /v/ variant
-        if playable := extract_playable_from_token(watch_html):
-            if not _is_blocked(playable):
-                return playable
-        log.warning(f"No /k/ token link found on {watch_url}")
+    token = find_token_in_watch_html(watch_html)
+    if not token:
+        # Give a hint about what the page contains for debugging
+        has_k = "/k/" in watch_html
+        has_v = "/v/" in watch_html
+        log.warning(
+            f"No token found on {watch_url} "
+            f"(has /k/: {has_k}, has /v/: {has_v}, "
+            f"len={len(watch_html)})"
+        )
         return None
 
-    token_url = urljoin(BASE_URL, token_path.lstrip("/"))
+    token_url = urljoin(BASE_URL, f"k/{token}")
 
     if not (tr := await network.request(token_url, log=log)):
         return None
@@ -119,7 +134,7 @@ async def resolve_event_stream(watch_url: str) -> str | None:
 
     playable = extract_playable_from_token(token_html)
     if not playable or _is_blocked(playable):
-        log.warning(f"No playable /v/ variant found at {token_url}")
+        log.warning(f"No /v/ variant found at {token_url}")
         return None
 
     return playable
