@@ -35,16 +35,18 @@ TIVIMATE_FILE = "bitestrm_tivimate.m3u8"
 
 # --- Regex patterns ---
 
-# Embed iframe URL: https://embed.sportsbite.org/selfhost/e/s-XXXX  (or relative /selfhost/e/s-XXXX)
+# Full embed iframe URL
 EMBED_IFRAME_RE = re.compile(
     r'(?:https?:)?//embed\.sportsbite\.org/selfhost/e/(s-[A-Za-z0-9]+)'
 )
-EMBED_IFRAME_REL_RE = re.compile(
-    r'(/selfhost/e/(s-[A-Za-z0-9]+))'
-)
 
-# Base64-encoded source inside the player page: window.atob("...")
-ATOB_RE = re.compile(r'window\.atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)')
+# Any session id like s-701604707d44dd544e05 anywhere in the HTML
+SID_ANY_RE = re.compile(r'\b(s-[a-f0-9]{12,32})\b')
+
+# The player's own source variable: window.atob("...")  (may have whitespace / quotes)
+ATOB_RE = re.compile(
+    r'window\.atob\(\s*["\']([A-Za-z0-9+/=\s]+)["\']\s*\)'
+)
 
 # Any /k/<token> occurrence
 TOKEN_ANY_RE = re.compile(r'/k/([A-Za-z0-9_\-]+)')
@@ -65,7 +67,7 @@ def _is_blocked(url: str) -> bool:
 
 
 def process_stream(variant_path: str) -> str:
-    """Turn /v/abc123 into an absolute URL."""
+    """Turn a relative path into an absolute URL."""
     if variant_path.startswith("http"):
         return variant_path
     return urljoin(BASE_URL, variant_path.lstrip("/"))
@@ -94,47 +96,15 @@ def decode_atob_source(html: str) -> str | None:
     if not (m := ATOB_RE.search(html)):
         return None
     try:
-        decoded = base64.b64decode(m.group(1)).decode("utf-8", errors="ignore").strip()
+        raw = re.sub(r"\s+", "", m.group(1))
+        decoded = base64.b64decode(raw).decode("utf-8", errors="ignore").strip()
     except Exception as e:
         log.warning(f"atob decode failed: {e}")
         return None
     return decoded or None
 
 
-def find_embed_sid(watch_html: str) -> str | None:
-    """Extract the s-XXXX embed session id from the watch page HTML."""
-    if not watch_html:
-        return None
-    if m := EMBED_IFRAME_RE.search(watch_html):
-        return m.group(1)
-    if m := EMBED_IFRAME_REL_RE.search(watch_html):
-        return m.group(2)
-    return None
-
-
-async def resolve_from_embed(embed_sid: str) -> str | None:
-    embed_url = f"https://embed.sportsbite.org/selfhost/e/{embed_sid}"
-
-    if not (r := await network.request(embed_url, log=log)):
-        return None
-
-    embed_html = r.text or ""
-
-    # Step 1: try base64 atob source (primary path)
-    token_path = decode_atob_source(embed_html)
-
-    # Step 2: maybe the embed HTML exposes a plain /k/ or /v/ link
-    if not token_path:
-        if m := TOKEN_ANY_RE.search(embed_html):
-            token_path = f"/k/{m.group(1)}"
-        elif playable := extract_playable_from_html(embed_html):
-            return playable
-
-    if not token_path:
-        log.warning(f"No atob source or /k/ token in embed page {embed_url}")
-        return None
-
-    # Normalise to an absolute URL
+async def resolve_token_to_variant(token_path: str) -> str | None:
     token_url = process_stream(token_path)
 
     if not (tr := await network.request(token_url, log=log)):
@@ -145,8 +115,35 @@ async def resolve_from_embed(embed_sid: str) -> str | None:
     if not playable or _is_blocked(playable):
         log.warning(f"No /v/ variant at {token_url}")
         return None
-
     return playable
+
+
+async def resolve_from_embed_sid(sid: str) -> str | None:
+    embed_url = f"https://embed.sportsbite.org/selfhost/e/{sid}"
+
+    if not (r := await network.request(embed_url, log=log)):
+        return None
+
+    embed_html = r.text or ""
+
+    # 1) atob source (primary)
+    token_path = decode_atob_source(embed_html)
+
+    # 2) plain /k/ link in embed page
+    if not token_path:
+        if m := TOKEN_ANY_RE.search(embed_html):
+            token_path = f"/k/{m.group(1)}"
+
+    # 3) maybe already a direct /v/
+    if not token_path:
+        if playable := extract_playable_from_html(embed_html):
+            return playable
+
+    if not token_path:
+        log.warning(f"No atob source or /k/ token in embed page {embed_url}")
+        return None
+
+    return await resolve_token_to_variant(token_path)
 
 
 async def resolve_event_stream(watch_url: str) -> str | None:
@@ -155,28 +152,36 @@ async def resolve_event_stream(watch_url: str) -> str | None:
 
     watch_html = r.text or ""
 
-    # --- Priority 1: embed iframe ---
-    if sid := find_embed_sid(watch_html):
-        if stream := await resolve_from_embed(sid):
+    # --- Priority 1: atob source directly in the watch page ---
+    if token_path := decode_atob_source(watch_html):
+        if stream := await resolve_token_to_variant(token_path):
             return stream
-        # Fall through to direct checks if embed resolution failed
 
     # --- Priority 2: direct /k/ token ---
     if m := TOKEN_ANY_RE.search(watch_html):
-        token_url = process_stream(f"/k/{m.group(1)}")
-        if tr := await network.request(token_url, log=log):
-            if playable := extract_playable_from_html(tr.text or ""):
-                if not _is_blocked(playable):
-                    return playable
+        if stream := await resolve_token_to_variant(f"/k/{m.group(1)}"):
+            return stream
 
     # --- Priority 3: direct /v/ variant ---
     if playable := extract_playable_from_html(watch_html):
         if not _is_blocked(playable):
             return playable
 
+    # --- Priority 4: embed iframe ---
+    if m := EMBED_IFRAME_RE.search(watch_html):
+        if stream := await resolve_from_embed_sid(m.group(1)):
+            return stream
+
+    # --- Priority 5: bare session id ---
+    if m := SID_ANY_RE.search(watch_html):
+        if stream := await resolve_from_embed_sid(m.group(1)):
+            return stream
+
     log.warning(
         f"No stream resolved on {watch_url} "
-        f"(len={len(watch_html)}, has_embed={bool(find_embed_sid(watch_html))})"
+        f"(len={len(watch_html)}, has_atob={'atob' in watch_html}, "
+        f"has_k={'/k/' in watch_html}, has_v={'/v/' in watch_html}, "
+        f"has_embed={'embed.sportsbite' in watch_html})"
     )
     return None
 
