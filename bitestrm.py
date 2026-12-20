@@ -38,31 +38,25 @@ TIVIMATE_FILE = "bitestrm_tivimate.m3u8"
 
 # --- Regex patterns ---
 
-# Full embed iframe URL anywhere in HTML
 EMBED_IFRAME_RE = re.compile(
     r'(?:https?:)?//embed\.sportsbite\.org/selfhost/e/(s-[A-Za-z0-9]+)'
 )
 
-# Relative embed path: /selfhost/e/s-XXXX
 EMBED_IFRAME_REL_RE = re.compile(
     r'/selfhost/e/(s-[A-Za-z0-9]+)'
 )
 
-# Session id anywhere: s-<hex or alnum>, min 10 chars after s-
 SID_ANY_RE = re.compile(r'\b(s-[A-Za-z0-9]{10,})\b')
 
-# window.atob("...") — tolerate whitespace inside the b64 string
+# window.atob("...") — tolerate whitespace inside b64
 ATOB_RE = re.compile(
     r'window\.atob\(\s*["\']([A-Za-z0-9+/=\s]+)["\']\s*\)'
 )
 
-# Any /k/<token> occurrence
 TOKEN_ANY_RE = re.compile(r'/k/([A-Za-z0-9_\-]+)')
 
-# Primary: /v/<token> — playable variant (no .m3u8 required)
 VARIANT_PATH_RE = re.compile(r'/v/([A-Za-z0-9_\-]+)')
 
-# Fallback: relative .m3u8, excluding decoy
 FALLBACK_M3U8_RE = re.compile(
     r'(["\'])(/[A-Za-z0-9_\-/]+\.m3u8(?:\?[^\s"\']*)?)\1'
 )
@@ -109,7 +103,6 @@ def decode_atob_source(html: str) -> str | None:
 
 
 def find_any_sid(html: str) -> str | None:
-    """Find any session id like s-701604707d44dd544e05 in HTML."""
     if not html:
         return None
     if m := EMBED_IFRAME_RE.search(html):
@@ -122,6 +115,7 @@ def find_any_sid(html: str) -> str | None:
 
 
 async def resolve_token_to_variant(token_path: str) -> str | None:
+    """Given /k/<token>, fetch it and extract the /v/<variant> stream URL."""
     token_url = process_stream(token_path)
     if not (tr := await network.request(token_url, log=log)):
         return None
@@ -141,25 +135,38 @@ async def resolve_from_embed_sid(sid: str) -> str | None:
 
     embed_html = r.text or ""
 
-    # 1) atob source (primary — contains /k/<token>)
+    # Try atob / /k/ / /v/ directly from the wrapper first
     token_path = decode_atob_source(embed_html)
-
-    # 2) plain /k/ link in embed page
     if not token_path:
         if m := TOKEN_ANY_RE.search(embed_html):
             token_path = f"/k/{m.group(1)}"
-
-    # 3) direct /v/ already present
     if not token_path:
         if playable := extract_playable_from_html(embed_html):
             return playable
 
+    # Wrapper page has no atob → fetch the raw player page
     if not token_path:
-        log.warning(
-            f"No atob source or /k/ token in embed page {embed_url} "
-            f"(len={len(embed_html)}, has_atob={'atob' in embed_html})"
-        )
-        return None
+        raw_url = f"{embed_url}?raw=1"
+        if not (rr := await network.request(raw_url, log=log)):
+            log.warning(f"Raw embed page unreachable: {raw_url}")
+            return None
+
+        raw_html = rr.text or ""
+
+        token_path = decode_atob_source(raw_html)
+        if not token_path:
+            if m := TOKEN_ANY_RE.search(raw_html):
+                token_path = f"/k/{m.group(1)}"
+        if not token_path:
+            if playable := extract_playable_from_html(raw_html):
+                return playable
+
+        if not token_path:
+            log.warning(
+                f"No atob source or /k/ token in raw embed page {raw_url} "
+                f"(len={len(raw_html)}, has_atob={'atob' in raw_html})"
+            )
+            return None
 
     return await resolve_token_to_variant(token_path)
 
@@ -170,25 +177,20 @@ async def resolve_event_stream(watch_url: str) -> str | None:
 
     watch_html = r.text or ""
 
-    # --- Priority 1: atob directly ---
     if token_path := decode_atob_source(watch_html):
         if stream := await resolve_token_to_variant(token_path):
             return stream
 
-    # --- Priority 2: /k/ token directly ---
     if m := TOKEN_ANY_RE.search(watch_html):
         if stream := await resolve_token_to_variant(f"/k/{m.group(1)}"):
             return stream
 
-    # --- Priority 3: /v/ variant directly ---
     if playable := extract_playable_from_html(watch_html):
         if not _is_blocked(playable):
             return playable
 
-    # --- Priority 4: session id → embed page ---
     sid = find_any_sid(watch_html)
     if sid:
-        log.info(f"Found session id {sid} on {watch_url} — following embed chain")
         if stream := await resolve_from_embed_sid(sid):
             return stream
 
@@ -196,8 +198,7 @@ async def resolve_event_stream(watch_url: str) -> str | None:
         f"No stream resolved on {watch_url} "
         f"(len={len(watch_html)}, has_atob={'atob' in watch_html}, "
         f"has_k={'/k/' in watch_html}, has_v={'/v/' in watch_html}, "
-        f"has_embed={'embed.sportsbite' in watch_html}, "
-        f"has_sid={bool(sid)}, sid={sid})"
+        f"has_sid={bool(sid)})"
     )
     return None
 
@@ -221,7 +222,6 @@ async def refresh_api_cache(now: Time) -> dict[str, Any]:
 
 
 def _find_sid_in_event(game_info: dict) -> str | None:
-    """Search the event JSON for any s-XXXX session id."""
     try:
         blob = json.dumps(game_info)
     except Exception:
@@ -274,10 +274,10 @@ async def get_events(cached_keys: KeysView[str]) -> dict[str, dict[str, str | fl
             if key in cached_keys:
                 continue
 
-            # Try the watch-page resolution first
+            # Try watch page first
             stream = await resolve_event_stream(watch_url)
 
-            # If that failed, try the sid embedded in the event JSON
+            # Fall back to the sid embedded in the event JSON
             if not stream:
                 event_sid = _find_sid_in_event(game_info)
                 if event_sid:
