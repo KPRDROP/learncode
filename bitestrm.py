@@ -4,7 +4,7 @@ from typing import Any
 from urllib.parse import urljoin, quote
 import asyncio
 import re
-import json
+import base64
 
 from utils import Cache, Time, get_logger, leagues, network
 
@@ -35,24 +35,28 @@ TIVIMATE_FILE = "bitestrm_tivimate.m3u8"
 
 # --- Regex patterns ---
 
-# Any /k/<token> occurrence anywhere in the HTML (href, script, JSON, etc.)
+# Embed iframe URL: https://embed.sportsbite.org/selfhost/e/s-XXXX  (or relative /selfhost/e/s-XXXX)
+EMBED_IFRAME_RE = re.compile(
+    r'(?:https?:)?//embed\.sportsbite\.org/selfhost/e/(s-[A-Za-z0-9]+)'
+)
+EMBED_IFRAME_REL_RE = re.compile(
+    r'(/selfhost/e/(s-[A-Za-z0-9]+))'
+)
+
+# Base64-encoded source inside the player page: window.atob("...")
+ATOB_RE = re.compile(r'window\.atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)')
+
+# Any /k/<token> occurrence
 TOKEN_ANY_RE = re.compile(r'/k/([A-Za-z0-9_\-]+)')
 
-# Primary: /v/<token> (the real playable variant — no .m3u8 extension required)
+# Primary: /v/<token> — the playable variant (no .m3u8 extension)
 VARIANT_PATH_RE = re.compile(r'/v/([A-Za-z0-9_\-]+)')
 
-# Fallback: relative .m3u8, excluding the decoy _ds/all-streams
+# Fallback: relative .m3u8, excluding the decoy
 FALLBACK_M3U8_RE = re.compile(
     r'(["\'])(/[A-Za-z0-9_\-/]+\.m3u8(?:\?[^\s"\']*)?)\1'
 )
 
-# JSON-ish fields that could carry a token directly
-TOKEN_FIELD_RE = re.compile(
-    r'"(?:token|stream_?token|streamToken|k|key|stream_?key|streamKey)"'
-    r'\s*:\s*"([A-Za-z0-9_\-]{16,})"'
-)
-
-# Blocked decoy paths
 BLOCKED_PATH_FRAGMENTS = ("_ds/all-streams", "/all-streams.m3u8")
 
 
@@ -61,24 +65,22 @@ def _is_blocked(url: str) -> bool:
 
 
 def process_stream(variant_path: str) -> str:
-    """Turn a relative path like /v/abc123 into an absolute URL."""
+    """Turn /v/abc123 into an absolute URL."""
     if variant_path.startswith("http"):
         return variant_path
     return urljoin(BASE_URL, variant_path.lstrip("/"))
 
 
-def extract_playable_from_token(token_html: str) -> str | None:
-    if not token_html:
+def extract_playable_from_html(html: str) -> str | None:
+    if not html:
         return None
 
-    # 1) Primary — the m3u8 variant line: /v/<token>
-    if m := VARIANT_PATH_RE.search(token_html):
+    if m := VARIANT_PATH_RE.search(html):
         variant = f"/v/{m.group(1)}"
         if not _is_blocked(variant):
             return process_stream(variant)
 
-    # 2) Fallback — relative .m3u8 (excluding the decoy)
-    if m := FALLBACK_M3U8_RE.search(token_html):
+    if m := FALLBACK_M3U8_RE.search(html):
         path = m.group(2)
         if not _is_blocked(path):
             return process_stream(path)
@@ -86,19 +88,65 @@ def extract_playable_from_token(token_html: str) -> str | None:
     return None
 
 
-def find_token_in_watch_html(watch_html: str) -> str | None:
+def decode_atob_source(html: str) -> str | None:
+    if not html:
+        return None
+    if not (m := ATOB_RE.search(html)):
+        return None
+    try:
+        decoded = base64.b64decode(m.group(1)).decode("utf-8", errors="ignore").strip()
+    except Exception as e:
+        log.warning(f"atob decode failed: {e}")
+        return None
+    return decoded or None
+
+
+def find_embed_sid(watch_html: str) -> str | None:
+    """Extract the s-XXXX embed session id from the watch page HTML."""
     if not watch_html:
         return None
-
-    # 1) Any /k/<token> occurrence
-    if m := TOKEN_ANY_RE.search(watch_html):
+    if m := EMBED_IFRAME_RE.search(watch_html):
         return m.group(1)
-
-    # 2) JSON token field
-    if m := TOKEN_FIELD_RE.search(watch_html):
-        return m.group(1)
-
+    if m := EMBED_IFRAME_REL_RE.search(watch_html):
+        return m.group(2)
     return None
+
+
+async def resolve_from_embed(embed_sid: str) -> str | None:
+    embed_url = f"https://embed.sportsbite.org/selfhost/e/{embed_sid}"
+
+    if not (r := await network.request(embed_url, log=log)):
+        return None
+
+    embed_html = r.text or ""
+
+    # Step 1: try base64 atob source (primary path)
+    token_path = decode_atob_source(embed_html)
+
+    # Step 2: maybe the embed HTML exposes a plain /k/ or /v/ link
+    if not token_path:
+        if m := TOKEN_ANY_RE.search(embed_html):
+            token_path = f"/k/{m.group(1)}"
+        elif playable := extract_playable_from_html(embed_html):
+            return playable
+
+    if not token_path:
+        log.warning(f"No atob source or /k/ token in embed page {embed_url}")
+        return None
+
+    # Normalise to an absolute URL
+    token_url = process_stream(token_path)
+
+    if not (tr := await network.request(token_url, log=log)):
+        return None
+
+    token_html = tr.text or ""
+    playable = extract_playable_from_html(token_html)
+    if not playable or _is_blocked(playable):
+        log.warning(f"No /v/ variant at {token_url}")
+        return None
+
+    return playable
 
 
 async def resolve_event_stream(watch_url: str) -> str | None:
@@ -107,37 +155,30 @@ async def resolve_event_stream(watch_url: str) -> str | None:
 
     watch_html = r.text or ""
 
-    # Maybe the page already contains a /v/ variant directly
-    if "v/" in watch_html:
-        direct = extract_playable_from_token(watch_html)
-        if direct and not _is_blocked(direct):
-            return direct
+    # --- Priority 1: embed iframe ---
+    if sid := find_embed_sid(watch_html):
+        if stream := await resolve_from_embed(sid):
+            return stream
+        # Fall through to direct checks if embed resolution failed
 
-    token = find_token_in_watch_html(watch_html)
-    if not token:
-        # Give a hint about what the page contains for debugging
-        has_k = "/k/" in watch_html
-        has_v = "/v/" in watch_html
-        log.warning(
-            f"No token found on {watch_url} "
-            f"(has /k/: {has_k}, has /v/: {has_v}, "
-            f"len={len(watch_html)})"
-        )
-        return None
+    # --- Priority 2: direct /k/ token ---
+    if m := TOKEN_ANY_RE.search(watch_html):
+        token_url = process_stream(f"/k/{m.group(1)}")
+        if tr := await network.request(token_url, log=log):
+            if playable := extract_playable_from_html(tr.text or ""):
+                if not _is_blocked(playable):
+                    return playable
 
-    token_url = urljoin(BASE_URL, f"k/{token}")
+    # --- Priority 3: direct /v/ variant ---
+    if playable := extract_playable_from_html(watch_html):
+        if not _is_blocked(playable):
+            return playable
 
-    if not (tr := await network.request(token_url, log=log)):
-        return None
-
-    token_html = tr.text or ""
-
-    playable = extract_playable_from_token(token_html)
-    if not playable or _is_blocked(playable):
-        log.warning(f"No /v/ variant found at {token_url}")
-        return None
-
-    return playable
+    log.warning(
+        f"No stream resolved on {watch_url} "
+        f"(len={len(watch_html)}, has_embed={bool(find_embed_sid(watch_html))})"
+    )
+    return None
 
 
 async def refresh_api_cache(now: Time) -> dict[str, Any]:
