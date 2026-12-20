@@ -241,8 +241,8 @@ async def get_events(cached_keys: KeysView[str]) -> dict[str, dict[str, str | fl
         api_data = await refresh_api_cache(now)
         API_FILE.write(api_data)
 
-    start_ts = now.delta(hours=-24).timestamp()
-    end_ts = now.delta(hours=24).timestamp()
+    start_ts = now.delta(hours=-48).timestamp()
+    end_ts = now.delta(hours=48).timestamp()
 
     counter: dict[str, int] = defaultdict(int)
     i = 1
