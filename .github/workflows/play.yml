@@ -2,7 +2,7 @@ name: Play Updater
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/50 * * * *'
   workflow_dispatch:
 
 permissions:
