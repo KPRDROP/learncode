@@ -1,0 +1,61 @@
+name: STREAMIX updater
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streamix-updater
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright "httpx[http2]" pytz "tzdata>=2026.3" "adblock>=0.6.0"
+
+      - name: Run STREAMIX updater
+        run: |
+          echo "Starting STREAMIX updater..."
+          python -m streamix
+
+      - name: Commit & push changes
+        run: |
+          if [[ -z "$(git status --porcelain streamix_vlc.m3u8 streamix_tivimate.m3u8)" ]]; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add streamix_vlc.m3u8 streamix_tivimate.m3u8
+          git commit -m "Update STREAMIX playlist"
+
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && \
+              git push origin HEAD:main && \
+              break
+            echo "Push attempt $i failed, retrying in 5s..."
+            sleep 5
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
