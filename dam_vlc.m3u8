@@ -1,1 +1,21 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[English EFL Trophy] Barnet vs Leicester City (DAM)" tvg-logo="/img/cards/m/ee72dab27c6ca078.jpg?v=3nf.t4l" group-title="Live Events",[English EFL Trophy] Barnet vs Leicester City (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401936562
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401936562
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/efl-trophy/2026-12-22/bar-lei/playlist.m3u8?tk=pkQM2JGzXRpbDr-SUNB05Q&e=1798017520
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[League One] Mansfield Town vs Leyton Orient (DAM)" tvg-logo="/img/cards/m/18fc7021c1ad8f45.jpg?v=3nf.t4l" group-title="Live Events",[League One] Mansfield Town vs Leyton Orient (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-45cacf73cb
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-45cacf73cb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/efl-league-one/2026-12-22/mnf-ley/playlist.m3u8?tk=YAm-614BoZsphTAoi4ixKA&e=1798017522
+#EXTINF:-1 tvg-chno="3" tvg-id="Live.Event.us" tvg-name="[Supercoppa Italiana] Inter Milan vs Lazio (DAM)" tvg-logo="/img/cards/m/7915476e19e63e1a.jpg?v=3nf.t4l" group-title="Live Events",[Supercoppa Italiana] Inter Milan vs Lazio (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=tsdb-2612849
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=tsdb-2612849
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/italian-supercoppa/2026-12-22/int-laz/playlist.m3u8?tk=YAm-614BoZsphTAoi4ixKA&e=1798017522
+#EXTINF:-1 tvg-chno="4" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men's Basketball] Ole Miss Rebels vs Southern Miss Golden Eagles (DAM)" tvg-logo="/img/cards/mens-college-basketball/401929376.jpg?v=3nf" group-title="Basketball",[NCAA Men's Basketball] Ole Miss Rebels vs Southern Miss Golden Eagles (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401929376
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401929376
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-22/usm-miss/playlist.m3u8?tk=d3-kTKVL0pkjMyd9zFcPiA&e=1798017523
