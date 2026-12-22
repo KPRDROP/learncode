@@ -4,8 +4,7 @@ import sys
 from collections.abc import KeysView
 from dataclasses import dataclass
 from functools import partial
-from itertools import chain
-from urllib.parse import urljoin, quote, urlsplit
+from urllib.parse import urljoin, quote
 
 from utils import Cache, Event, Time, get_logger, leagues, network
 
@@ -56,10 +55,6 @@ class StreamixEvent(Event):
 
 
 def _extract_m3u8_urls(data: object) -> list[str]:
-    """
-    Recursively walk arbitrary JSON data and collect every string value that
-    looks like an .m3u8 URL (or is stored under a 'playUrl' key).
-    """
     found: list[str] = []
 
     def _walk(node: object) -> None:
@@ -79,7 +74,6 @@ def _extract_m3u8_urls(data: object) -> list[str]:
 
     _walk(data)
 
-    # De-duplicate while preserving order
     seen: set[str] = set()
     unique: list[str] = []
     for u in found:
@@ -91,10 +85,6 @@ def _extract_m3u8_urls(data: object) -> list[str]:
 
 
 async def get_match_streams(match_url: str, url_num: int) -> list[str]:
-    """
-    Request the matches endpoint for a given event id and return every
-    m3u8 stream found in the plain-text JSON.
-    """
     if not (
         resp := await network.request(
             match_url,
@@ -152,7 +142,6 @@ async def get_events(cached_keys: KeysView[str]) -> list[StreamixEvent]:
         log.warning("Invalid JSON from feed endpoint")
         return events
 
-    # The feed may be a list, or a dict containing a list under common keys.
     items: list[dict] = []
     if isinstance(api_data, list):
         items = [i for i in api_data if isinstance(i, dict)]
@@ -174,7 +163,6 @@ async def get_events(cached_keys: KeysView[str]) -> list[StreamixEvent]:
             continue
 
         if category not in SPORT_CATEGORIES:
-            # still accept unknown categories, but keep tag clean
             category = category or "other"
 
         key = f"[{category}] {title} ({TAG})"
@@ -184,6 +172,8 @@ async def get_events(cached_keys: KeysView[str]) -> list[StreamixEvent]:
 
         match_url = urljoin(MATCHES_URL, quote(str(event_id)))
 
+        # Event base class here does not accept event_ts, so only pass the
+        # fields it actually supports.
         events.append(
             StreamixEvent(
                 sport=category,
@@ -191,7 +181,6 @@ async def get_events(cached_keys: KeysView[str]) -> list[StreamixEvent]:
                 logo=poster,
                 link=match_url,
                 timestamp=now.timestamp(),
-                event_ts=now.timestamp(),
                 event_id=str(event_id),
             )
         )
