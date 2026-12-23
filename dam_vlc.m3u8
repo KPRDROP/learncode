@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al-Ahli vs Al-Nassr (DAM)" tvg-logo="/img/cards/m/4322da739b0fe84d.jpg?v=3nf.t4l" group-title="Live Events",[Saudi Super Cup] Al-Ahli vs Al-Nassr (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=tsdb-2657267
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=tsdb-2657267
+#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men's Basketball] UConn Huskies vs Georgetown Hoyas (DAM)" tvg-logo="/img/cards/mens-college-basketball/401920578.jpg?v=3nf" group-title="Basketball",[NCAA Men's Basketball] UConn Huskies vs Georgetown Hoyas (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401920578
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401920578
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/al-ahli-vs-al-nassr-34162/playlist.m3u8?tk=8KxmWipfm0jQbp4Shgl-uQ&e=1798088832
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-23/gtwn-conn/playlist.m3u8?tk=IFjDQYuEuyDgmtpMv9WCqQ&e=1798109011
