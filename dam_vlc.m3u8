@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Golden State Warriors vs Denver Nuggets (DAM)" tvg-logo="/img/cards/nba/401909101.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Golden State Warriors vs Denver Nuggets (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401909101
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401909101
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Aston Villa vs Leeds United (DAM)" tvg-logo="/img/cards/eng.1/401878737.jpg?v=grn2nf" group-title="Live Events",[Premier League] Aston Villa vs Leeds United (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-44d536a435
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-44d536a435
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nba/2026-12-25/den-gs/playlist.m3u8?tk=RndckB9JSmDCd78zTJILzg&e=1798305579
+https://messi.damitv.st/live-hls/channel/pl/2026-12-26/avl-lee/playlist.m3u8?tk=ekcrX_UmITUtts48H_YIrw&e=1798332177
