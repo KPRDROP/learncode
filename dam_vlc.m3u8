@@ -1,11 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Liverpool (DAM)" tvg-logo="/img/cards/eng.1/401878733.jpg?v=grn2nf" group-title="Live Events",[Premier League] Hull City vs Liverpool (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-61f39e57f6
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-61f39e57f6
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Newcastle United vs Manchester City (DAM)" tvg-logo="/img/cards/eng.1/401878732.jpg?v=grn2nf" group-title="Live Events",[Premier League] Newcastle United vs Manchester City (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-ca6d9f901c
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-ca6d9f901c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/pl/2026-12-26/hul-liv/playlist.m3u8?tk=5pNmQk2qikq0dm4VaUSOOA&e=1798351057
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Washington Wizards vs Portland Trail Blazers (DAM)" tvg-logo="/img/cards/nba/401910187.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Washington Wizards vs Portland Trail Blazers (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910187
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910187
+https://messi.damitv.st/live-hls/channel/pl/2026-12-26/new-mci/playlist.m3u8?tk=MVdIm15DO2OaDypp_0MQMQ&e=1798364379
+#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Atlanta Hawks vs Charlotte Hornets (DAM)" tvg-logo="/img/cards/nba/401910188.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Atlanta Hawks vs Charlotte Hornets (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910188
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910188
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nba/2026-12-26/por-wsh/playlist.m3u8?tk=5pNmQk2qikq0dm4VaUSOOA&e=1798351057
+https://messi.damitv.st/live-hls/channel/nba/2026-12-26/cha-atl/playlist.m3u8?tk=ydNplNzm7RDClfFRL0_riQ&e=1798364380
+#EXTINF:-1 tvg-chno="3" tvg-id="NFL.Dummy.us" tvg-name="[National Football League] Indianapolis Colts vs Cincinnati Bengals (DAM)" tvg-logo="/img/cards/nfl/401873145.jpg?v=img3nf" group-title="Football",[National Football League] Indianapolis Colts vs Cincinnati Bengals (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401873145
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401873145
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nfl/2026-12-26/cin-ind/playlist.m3u8?tk=ydNplNzm7RDClfFRL0_riQ&e=1798364380
+#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Utah Jazz vs Indiana Pacers (DAM)" tvg-logo="/img/cards/nba/401910189.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Utah Jazz vs Indiana Pacers (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910189
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910189
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nba/2026-12-26/ind-utah/playlist.m3u8?tk=ydNplNzm7RDClfFRL0_riQ&e=1798364380
