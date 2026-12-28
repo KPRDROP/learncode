@@ -66,8 +66,8 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
     }
 
     # Expanded time window to catch more events
-    start_dt = now.delta(hours=-6)
-    end_dt = now.delta(hours=6)
+    start_dt = now.delta(hours=-12)
+    end_dt = now.delta(hours=12)
 
     for info in api_data.get("matches", []):
         event_name, sport = info["matchstr"], info["league"]
