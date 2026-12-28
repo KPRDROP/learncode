@@ -1,1 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Minnesota Wild vs Vegas Golden Knights (DAM)" tvg-logo="/img/cards/nhl/401893012.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Minnesota Wild vs Vegas Golden Knights (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893012
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893012
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/vgk-min/playlist.m3u8?tk=eZ8TnzUKBBH63T9IASQCmw&e=1798526872
