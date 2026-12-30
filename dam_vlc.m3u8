@@ -1,6 +1,56 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Auburn Tigers vs Louisville Cardinals (DAM)" tvg-logo="/img/cards/college-football/401874427.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Auburn Tigers vs Louisville Cardinals (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874427
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874427
+#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men's Basketball] Nebraska Cornhuskers vs New Haven Chargers (DAM)" tvg-logo="/img/cards/mens-college-basketball/401926066.jpg?v=3nf" group-title="Basketball",[NCAA Men's Basketball] Nebraska Cornhuskers vs New Haven Chargers (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401926066
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401926066
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub/playlist.m3u8?tk=gi_8yH6KLolsI_7pXKtvSw&e=1798689282
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-30/nhvn-neb/playlist.m3u8?tk=GSEVxKj98sLPwPJJHdh_7g&e=1798710929
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Coventry City vs Brentford (DAM)" tvg-logo="/img/cards/eng.1/401878730.jpg?v=grn2nf" group-title="Live Events",[Premier League] Coventry City vs Brentford (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-aecf9146d3
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-aecf9146d3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/cov-bre/playlist.m3u8?tk=yXM7fPm304nFw9UqXZ4--g&e=1798710930
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Crystal Palace vs AFC Bournemouth (DAM)" tvg-logo="/img/cards/eng.1/401879193.jpg?v=grn2nf" group-title="Live Events",[Premier League] Crystal Palace vs AFC Bournemouth (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-2d7107cf6b
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-2d7107cf6b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/cry-bou/playlist.m3u8?tk=yXM7fPm304nFw9UqXZ4--g&e=1798710930
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Fulham vs Arsenal (DAM)" tvg-logo="/img/cards/eng.1/401879191.jpg?v=grn2nf" group-title="Live Events",[Premier League] Fulham vs Arsenal (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-5203f626da
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-5203f626da
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/ful-ars/playlist.m3u8?tk=yXM7fPm304nFw9UqXZ4--g&e=1798710930
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester United vs Sunderland (DAM)" tvg-logo="/img/cards/eng.1/401879188.jpg?v=grn2nf" group-title="Live Events",[Premier League] Manchester United vs Sunderland (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-1e77152de5
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-1e77152de5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/mun-sun/playlist.m3u8?tk=c4bYLSSfAFYjwQ30hju3UA&e=1798710931
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Newcastle United vs Nottingham Forest (DAM)" tvg-logo="/img/cards/eng.1/401879187.jpg?v=grn2nf" group-title="Live Events",[Premier League] Newcastle United vs Nottingham Forest (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-dedfb5702b
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-dedfb5702b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/new-nfo/playlist.m3u8?tk=c4bYLSSfAFYjwQ30hju3UA&e=1798710931
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Scottish Premiership] Dundee United vs Celtic (DAM)" tvg-logo="/img/cards/sco.1/401878295.jpg?v=3nf" group-title="Live Events",[Scottish Premiership] Dundee United vs Celtic (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-b16de6e06b
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-b16de6e06b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/spfl-premiership/2026-12-30/dun-cel/playlist.m3u8?tk=c4bYLSSfAFYjwQ30hju3UA&e=1798710931
+#EXTINF:-1 tvg-chno="8" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Kentucky Wildcats vs Penn State Nittany Lions (DAM)" tvg-logo="/img/cards/college-football/401874428.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Kentucky Wildcats vs Penn State Nittany Lions (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874428
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874428
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/psu-uk/playlist.m3u8?tk=ola-NDliiqs_rgszl4eIUw&e=1798710932
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Aston Villa vs Liverpool (DAM)" tvg-logo="/img/cards/eng.1/401879194.jpg?v=grn2nf" group-title="Live Events",[Premier League] Aston Villa vs Liverpool (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-19b64c7a6f
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-19b64c7a6f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/avl-liv/playlist.m3u8?tk=ola-NDliiqs_rgszl4eIUw&e=1798710932
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Ipswich Town vs Chelsea (DAM)" tvg-logo="/img/cards/eng.1/401879189.jpg?v=grn2nf" group-title="Live Events",[Premier League] Ipswich Town vs Chelsea (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-c9e77531f6
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-c9e77531f6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/pl/2026-12-30/ips-che/playlist.m3u8?tk=ola-NDliiqs_rgszl4eIUw&e=1798710932
+#EXTINF:-1 tvg-chno="11" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] New York Islanders vs Washington Capitals (DAM)" tvg-logo="/img/cards/nhl/401893030.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] New York Islanders vs Washington Capitals (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893030
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893030
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-30/wsh-nyi/playlist.m3u8?tk=JSkfJTGtfgRdWBIU5WN5IQ&e=1798710933
