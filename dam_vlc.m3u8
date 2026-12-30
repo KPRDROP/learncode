@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[National Basketball League] Brisbane Bullets vs Adelaide 36ers (DAM)" tvg-logo="/img/cards/nbl/401875335.jpg?v=3nf" group-title="Basketball",[National Basketball League] Brisbane Bullets vs Adelaide 36ers (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401875335
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401875335
+#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Auburn Tigers vs Louisville Cardinals (DAM)" tvg-logo="/img/cards/college-football/401874427.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Auburn Tigers vs Louisville Cardinals (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874427
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874427
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nbl/2026-12-30/bri-adl/playlist.m3u8?tk=w7t9BJpXEy22vPNxa7SM-g&e=1798659899
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub/playlist.m3u8?tk=gi_8yH6KLolsI_7pXKtvSw&e=1798689282
