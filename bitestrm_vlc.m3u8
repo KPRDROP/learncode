@@ -1,11 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Football.Dummy.us" tvg-name="Florida Gators at Nebraska Cornhuskers 1 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Florida Gators at Nebraska Cornhuskers 1 | American Football (BITESTRM)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="Al Ittihad vs Al Taawoun 1 | football (BITESTRM)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",Al Ittihad vs Al Taawoun 1 | football (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/80ncaMggpySf_KsNoAy7NwbXZk8REEH8CZux9fD6h-AsSsnQ57U
+#EXTINF:-1 tvg-chno="2" tvg-id="Ice.Hockey.Dummy.us" tvg-name="Latvia vs. Switzerland 1 | hockey (BITESTRM)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",Latvia vs. Switzerland 1 | hockey (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/mCsAYCRM7z9w-SzUeO3pj9po38T8M41hVlcL4N05MSeuo2ef9JQ
+#EXTINF:-1 tvg-chno="3" tvg-id="Football.Dummy.us" tvg-name="Florida Gators at Nebraska Cornhuskers 1 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",Florida Gators at Nebraska Cornhuskers 1 | American Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
 https://sportsbite.org/v/g-wnyY83_W_YGn8Kqn24iPxYwPAe1Zx8YE2Kz6VANMJ9aEOnurM
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="San Antonio Spurs vs. Charlotte Hornets 1 | Basketball (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",San Antonio Spurs vs. Charlotte Hornets 1 | Basketball (BITESTRM)
+#EXTINF:-1 tvg-chno="4" tvg-id="Football.Dummy.us" tvg-name="SMU Mustangs at UCLA Bruins 1 | American Football (BITESTRM)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",SMU Mustangs at UCLA Bruins 1 | American Football (BITESTRM)
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 #EXTVLCOPT:http-origin=https://sportsbite.org
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
-https://sportsbite.org/v/ytBrz9Fw8ZD-rc_smn7btC2dYUzCUdCqCi2XQ2M4QyRps6z7OkM
+https://sportsbite.org/v/AH8bfh8cbzmc1edWpJgXTsbYqwLRSc7DM_C165BON00RNPICD5k
+#EXTINF:-1 tvg-chno="5" tvg-id="NHL.Hockey.Dummy.us" tvg-name="Pittsburgh Penguins vs. Ottawa Senators 1 | Ice Hockey (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",Pittsburgh Penguins vs. Ottawa Senators 1 | Ice Hockey (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/CrknXZJrf6TXUjOUV1tJ6CM6TlXpEhi-e-qDzOcO1QmZAVPLOkM
+#EXTINF:-1 tvg-chno="6" tvg-id="NHL.Hockey.Dummy.us" tvg-name="Carolina Hurricanes vs. Detroit Red Wings 1 | Ice Hockey (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",Carolina Hurricanes vs. Detroit Red Wings 1 | Ice Hockey (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/QbD9tGgmPdvk6Nv5aO5HxvJTNVyvKe31XBn2AzjwzuQ5FIkjIEU
+#EXTINF:-1 tvg-chno="7" tvg-id="NHL.Hockey.Dummy.us" tvg-name="Montreal Canadiens vs. Tampa Bay Lightning 1 | Ice Hockey (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",Montreal Canadiens vs. Tampa Bay Lightning 1 | Ice Hockey (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/28m1gd3LNHjtbEAmbJzOoWcLUx6XAqqKBQgunyYCqKDuoNv_nNw
+#EXTINF:-1 tvg-chno="8" tvg-id="NHL.Hockey.Dummy.us" tvg-name="Washington Capitals vs. Columbus Blue Jackets 1 | Ice Hockey (BITESTRM)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",Washington Capitals vs. Columbus Blue Jackets 1 | Ice Hockey (BITESTRM)
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+#EXTVLCOPT:http-origin=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; G011A Build/PI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.70 Mobile Safari/537.36
+https://sportsbite.org/v/16jsqpwtDa15qKScQ8vxXWRS_Kz8FqsrJUHXIM3W_4ER6UFhuq0
