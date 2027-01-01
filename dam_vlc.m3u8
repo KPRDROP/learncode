@@ -1,36 +1,36 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Nebraska Cornhuskers vs Florida Gators (DAM)" tvg-logo="/img/cards/college-football/401874429.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Nebraska Cornhuskers vs Florida Gators (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874429
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874429
+#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Sacramento Kings vs Brooklyn Nets (DAM)" tvg-logo="/img/cards/nba/401910231.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Sacramento Kings vs Brooklyn Nets (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910231
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910231
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-31/fla-neb/playlist.m3u8?tk=vo2vwo4L5l0sd_0VKGXDkQ&e=1798785119
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Charlotte Hornets vs San Antonio Spurs (DAM)" tvg-logo="/img/cards/nba/401910226.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Charlotte Hornets vs San Antonio Spurs (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910226
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910226
+https://messi.damitv.st/live-hls/channel/nba/2026-12-31/bkn-sac/playlist.m3u8?tk=sUx22k9ZuHofO3gI0FUc7w&e=1798805370
+#EXTINF:-1 tvg-chno="2" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Utah Mammoth vs Colorado Avalanche (DAM)" tvg-logo="/img/cards/nhl/401891812.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Utah Mammoth vs Colorado Avalanche (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401891812
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401891812
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nba/2026-12-31/sa-cha/playlist.m3u8?tk=UayUcAhozPzYMuki9TFiTw&e=1798785120
-#EXTINF:-1 tvg-chno="3" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] UCLA Bruins vs SMU Mustangs (DAM)" tvg-logo="/img/cards/college-football/401874396.jpg?v=nf2nf" group-title="Football",[NCAA - Football] UCLA Bruins vs SMU Mustangs (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874396
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874396
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/col-uta/playlist.m3u8?tk=nNnl8GPycvddJT6TwOw75Q&e=1798805371
+#EXTINF:-1 tvg-chno="3" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men's Basketball] Butler Bulldogs vs UConn Huskies (DAM)" tvg-logo="/img/cards/mens-college-basketball/401920583.jpg?v=3nf" group-title="Basketball",[NCAA Men's Basketball] Butler Bulldogs vs UConn Huskies (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401920583
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401920583
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-31/smu-ucla/playlist.m3u8?tk=UayUcAhozPzYMuki9TFiTw&e=1798785120
-#EXTINF:-1 tvg-chno="4" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Ottawa Senators vs Pittsburgh Penguins (DAM)" tvg-logo="/img/cards/nhl/401893035.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Ottawa Senators vs Pittsburgh Penguins (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893035
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893035
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-31/conn-btlr/playlist.m3u8?tk=nNnl8GPycvddJT6TwOw75Q&e=1798805371
+#EXTINF:-1 tvg-chno="4" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Missouri Tigers vs Baylor Bears (DAM)" tvg-logo="/img/cards/college-football/401874431.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Missouri Tigers vs Baylor Bears (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874431
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874431
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/pit-ott/playlist.m3u8?tk=U_jyifswZ_7_OE1XMzN3fQ&e=1798785121
-#EXTINF:-1 tvg-chno="5" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Detroit Red Wings vs Carolina Hurricanes (DAM)" tvg-logo="/img/cards/nhl/401893036.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Detroit Red Wings vs Carolina Hurricanes (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893036
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893036
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-31/bay-miz/playlist.m3u8?tk=nNnl8GPycvddJT6TwOw75Q&e=1798805371
+#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] New Orleans Pelicans vs Los Angeles Lakers (DAM)" tvg-logo="/img/cards/nba/401910232.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] New Orleans Pelicans vs Los Angeles Lakers (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910232
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910232
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/car-det/playlist.m3u8?tk=U_jyifswZ_7_OE1XMzN3fQ&e=1798785121
-#EXTINF:-1 tvg-chno="6" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Tampa Bay Lightning vs Montreal Canadiens (DAM)" tvg-logo="/img/cards/nhl/401893037.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Tampa Bay Lightning vs Montreal Canadiens (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893037
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893037
+https://messi.damitv.st/live-hls/channel/nba/2026-12-31/lal-no/playlist.m3u8?tk=tOpLpplBe8gb02BItHpzIw&e=1798805372
+#EXTINF:-1 tvg-chno="6" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[National Basketball Association] Oklahoma City Thunder vs Miami Heat (DAM)" tvg-logo="/img/cards/nba/401910233.jpg?v=ghst2nf" group-title="Basketball",[National Basketball Association] Oklahoma City Thunder vs Miami Heat (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401910233
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401910233
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/mtl-tb/playlist.m3u8?tk=U_jyifswZ_7_OE1XMzN3fQ&e=1798785121
-#EXTINF:-1 tvg-chno="7" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Columbus Blue Jackets vs Washington Capitals (DAM)" tvg-logo="/img/cards/nhl/401893038.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Columbus Blue Jackets vs Washington Capitals (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893038
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893038
+https://messi.damitv.st/live-hls/channel/nba/2026-12-31/mia-okc/playlist.m3u8?tk=tOpLpplBe8gb02BItHpzIw&e=1798805372
+#EXTINF:-1 tvg-chno="7" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[National Hockey League] Calgary Flames vs Winnipeg Jets (DAM)" tvg-logo="/img/cards/nhl/401893040.jpg?v=spl2nf" group-title="Live Events",[National Hockey League] Calgary Flames vs Winnipeg Jets (DAM)
+#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401893040
+#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401893040
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/wsh-cbj/playlist.m3u8?tk=U_jyifswZ_7_OE1XMzN3fQ&e=1798785121
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-31/wpg-cgy/playlist.m3u8?tk=tOpLpplBe8gb02BItHpzIw&e=1798805372
