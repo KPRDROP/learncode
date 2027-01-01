@@ -1,11 +1,1 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Championship] West Bromwich Albion vs Stoke City (DAM)" tvg-logo="/img/cards/eng.2/401880563.jpg?v=3nf" group-title="Live Events",[Championship] West Bromwich Albion vs Stoke City (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=mm-own-316859be2c
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=mm-own-316859be2c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/efl-championship/2027-01-01/wba-stk/playlist.m3u8?tk=XMoEpjIN5lRdT0JFiCfw0A&e=1798864414
-#EXTINF:-1 tvg-chno="2" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA - Football] Notre Dame Fighting Irish vs Iowa Hawkeyes (DAM)" tvg-logo="/img/cards/college-football/401874320.jpg?v=nf2nf" group-title="Football",[NCAA - Football] Notre Dame Fighting Irish vs Iowa Hawkeyes (DAM)
-#EXTVLCOPT:http-referrer=https://ondemand.st/embed/?id=espn-401874320
-#EXTVLCOPT:http-origin=https://ondemand.st/embed/?id=espn-401874320
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://messi.damitv.st/live-hls/channel/cfb/2027-01-01/iowa-nd/playlist.m3u8?tk=3Hp1fCLp6v8QJ2K93UzqtQ&e=1798864419
